@@ -1,7 +1,7 @@
 # 📖 ClivGui - Documentação Completa
 
 **Versão:** 1.0.0
-**Última Atualização:** 07/02/2024
+**Última Atualização:** 07/02/2026
 **Autor:** Night613
 **Licença:** MIT
 
